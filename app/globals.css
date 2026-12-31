@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap");
+* { margin:0; padding:0; box-sizing:border-box }
+body { background:#061326; color:#fff6e5; font-family:"Bricolage Grotesque",sans-serif; text-align:center }
+section { position:relative; height:100vh; height:100svh; overflow:hidden; display:grid; place-items:center }
+.photo,.shade,.clip,.fx,.clip video { position:absolute; inset:0; width:100%; height:100% }
+.photo { background-size:cover; background-position:center; opacity:0; transition:opacity 1.5s, transform 8s }
+.photo.on { opacity:1; transform:scale(1.08) }
+.shade { background:linear-gradient(#06132666, #061326ee) }
+.content { position:relative; padding:16px }
+h1 { font-size:clamp(3rem,11vw,8rem); line-height:1; font-weight:800 }
+.content>p { font-size:1.3rem; color:#ffc857; margin:8px 0 32px }
+.clock { display:flex; justify-content:center; gap:clamp(12px,4vw,48px) }
+.clock div { overflow:hidden; min-width:2.2ch; font-size:clamp(2.2rem,8vw,5rem) }
+.clock b { display:block; animation:roll .4s ease-out; font-variant-numeric:tabular-nums }
+.clock span { font-size:1rem; color:#ffc857 }
+.clip { opacity:0; transform:translateY(100%) }
+.clip.on { opacity:1; transform:none; transition:transform .45s ease-out, opacity .2s; z-index:1 }
+.clip video { object-fit:cover }
+.clip small { position:absolute; bottom:16px; left:16px; right:16px; text-shadow:0 1px 4px #000 }
+.fx { z-index:2; pointer-events:none }
+.big { position:relative; z-index:3; padding:16px; text-shadow:0 4px 30px #000 }
+.big strong { display:block; font-size:min(55vw,55vh); line-height:1; animation:pop .9s ease-out }
+h2 { font-size:clamp(2.5rem,9vw,7rem); color:#ffc857; animation:pop .9s ease-out }
+h2 span { display:block; font-size:1.2rem; color:#fff6e5; margin-top:16px }
+@keyframes roll { from { transform:translateY(100%) } }
+@keyframes pop { from { transform:scale(1.6); opacity:0 } }
+@media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important } }
+h1 i { display:inline-block; font-style:normal; animation:drop .8s cubic-bezier(.2,1.6,.4,1) backwards, glow 3s ease-in-out infinite alternate }
+.stars { position:absolute; inset:0; background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ffc857 1px,transparent 1.5px); background-size:90px 90px,140px 140px; animation:twinkle 2s ease-in-out infinite alternate }
+.lanterns i { position:absolute; bottom:-60px; width:22px; height:30px; border-radius:45% 45% 35% 35%; background:#ff9d3c; box-shadow:0 0 24px 8px #ff9d3c88; animation:rise linear infinite }
+.clock>div { padding:8px 10px; border:1px solid #ffc85788; border-radius:16px; background:#06132699; animation:beat 1s ease-in-out infinite }
+.content>small { display:block; margin-bottom:16px }
+@keyframes drop { from { transform:translateY(-120px) rotate(-30deg); opacity:0 } }
+@keyframes glow { to { text-shadow:0 0 30px #ffc857 } }
+@keyframes twinkle { to { opacity:.25 } }
+@keyframes rise { to { transform:translate(40px,-115vh) } }
+@keyframes beat { 50% { transform:translateY(-8px) } }
+
+/* tampilan HP potrait */
+body { background: #000; }
+main { width: 100%; max-width: calc(100vh * 9 / 16); margin: 0 auto; background: #061326; }
+section { container-type: size; }
+h1 { font-size: 14cqw; }
+.clock { gap: 2cqw; }
+.clock div { font-size: 9cqw; }
+.clock span { font-size: 3.5cqw; }
+.big strong { font-size: 60cqw; }
+h2 { font-size: 13cqw; }
