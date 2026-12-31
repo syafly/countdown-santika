@@ -38,7 +38,7 @@ export default function Countdown({ photos }) {
         <div className="shade" />
         <div className="stars" />
         {!final && <Fireworks />}
-        <div className="lanterns">{Array.from({ length: 12 }, (_, i) => <i key={i} style={{ left: `${(i * 37) % 100}%`, animationDelay: `${-i * 1.7}s`, animationDuration: `${14 + (i % 5) * 3}s` }} />)}</div>
+        <div className="lanterns">{Array.from({ length: 12 }, (_, i) => <i key={i} style={{ left: `${(i * 37) % 100}%`, animationDelay: `${-i * 1.7}s`, animationDuration: `${22 + (i % 5) * 5}s` }} />)}</div>
         <div className="content">
           <h1>{[..."Menuju 2027"].map((ch, i) => <i key={i} style={{ animationDelay: `${i * 0.08}s` }}>{ch === " " ? "\u00a0" : ch}</i>)}</h1>
           <p>Hotel Santika Makassar</p>
